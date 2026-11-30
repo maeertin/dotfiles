@@ -5,6 +5,7 @@
 !.config/ghostty
 !.config/karabiner
 !.config/nvim
+!.config/rex
 !.config/zellij
 
 # working files
