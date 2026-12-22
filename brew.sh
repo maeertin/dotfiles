@@ -32,15 +32,13 @@ brew install z
 
 # git utils
 brew install gh
+gh extension install github/gh-stack
 
 # Install other useful binaries
 # brew install node # This installs `npm` too using the recommended installation method
 
 brew install anomalyco/tap/opencode-v2
-brew install codex
-brew install ffmpeg
 brew install lazygit
-brew install ncdu
 brew install neovim
 brew install rbenv
 brew install ripgrep

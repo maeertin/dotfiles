@@ -8,7 +8,6 @@
 # Install native apps
 
 # daily
-brew install --cask 1password-cli
 brew install --cask dropbox
 brew install --cask karabiner-elements
 brew install --cask microsoft-teams
@@ -22,6 +21,7 @@ brew install --cask alacritty
 brew install --cask figma
 brew install --cask ghostty
 brew install --cask imageoptim
+brew install --cask rex-app
 brew install --cask stablyai/orca/orca
 
 # browsers

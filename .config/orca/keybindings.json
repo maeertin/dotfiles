@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "keybindings": {},
+  "platforms": {
+    "darwin": {
+      "tab.previousAllTypes": ["Ctrl+h", "Mod+Shift+BracketLeft"],
+      "tab.nextAllTypes": ["Ctrl+l", "Mod+Shift+BracketRight"],
+      "worktree.navigateUp": ["Ctrl+k", "Mod+Shift+ArrowUp"],
+      "worktree.navigateDown": ["Ctrl+j", "Mod+Shift+ArrowDown"],
+      "tab.selectByIndex": ["Mod+1"],
+      "workspace.selectByIndex": ["Ctrl+1"],
+      "tab.newAgent": ["Mod+Shift+T"],
+      "tab.reopenClosed": ["Mod+Alt+T"]
+    },
+    "linux": {},
+    "win32": {}
+  },
+  "migrations": {
+    "legacySettings": "done"
+  }
+}

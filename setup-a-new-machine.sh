@@ -128,31 +128,8 @@ open /Applications/Dropbox.app
 # autocompletion for git branch names https://git-scm.com/book/en/v1/Git-Basics-Tips-and-Tricks
 curl https://raw.githubusercontent.com/git/git/master/contrib/completion/git-completion.bash -o ~/.git-completion.bash
 
-
-# type `git open` to open the GitHub page or website for a repository
-npm install -g git-open
-
-# npm alternative
-npm install -g yarn
-
-# better workflow than npm/yarn link for package authors
-npm install -g yalc
-
-# trash as the safe `rm` alternative
-npm install -g trash-cli
-
-# A simple server for static files.
-npm install -g statikk
-
-# consider reusing your current .z file if possible. it's painful to rebuild :)
-# z is hooked up in .bash_profile
-
-
-# iterm with more margin! http://hackr.it/articles/prettier-gutter-in-iterm-2/
-#   (admittedly not as easy to maintain)
-
 # install nvm (Node Version Nanager, https://github.com/nvm-sh/nvm)
-curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.42.0/install.sh | bash
 
 
 ###
